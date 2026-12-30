@@ -4,7 +4,7 @@ Forward Deployed Engineer @ **Phinite** | Final year @ **IIT Bhilai**
 
 ### What I'm working on right now
 
-- Building an agent orchestration layer at [Phinite](https://www.phinite.ai)
+- Building the orchestration layer that runs AI agents in production at [Phinite](https://www.phinite.ai)
 - Turning complex enterprise problems into AI workflows people can manage: multi-agent systems, tool calling, long-term memory, and human approval where it matters
 - Working as an AI engineer across the stack: context engineering, retrieval (RAG), MCP tools, evals and guardrails
 
