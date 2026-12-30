@@ -1,6 +1,6 @@
 # Vasu Garg
 
-Forward deployed engineer @ **Phinite** | Final year @ **IIT Bhilai**
+Forward Deployed Engineer @ **Phinite** | Final year @ **IIT Bhilai**
 
 ### What I'm working on right now
 
